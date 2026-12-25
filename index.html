@@ -1,0 +1,1270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ruchira Fashions — Indian Ethnic Wear &amp; Latest Fashion Trends</title>
+  <meta
+    name="description"
+    content="Welcome to Ruchira Fashions — where elegance meets quality & affordability. Discover Indian ethnic wear, sarees, kurta sets, and festive collections."
+  />
+
+  <!-- Google Fonts inspired by heritage boutique editorial styling -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="traditional.css" />
+  <link rel="stylesheet" href="blouse-customization.css" />
+  <link rel="stylesheet" href="auth.css" />
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <!-- Desktop Left Navigation -->
+      <nav class="header-nav header-nav-left" aria-label="Primary">
+        <a href="#collections">Collections</a>
+        <a href="#what-we-offer">What We Offer</a>
+        <a href="#our-mission">Our Mission</a>
+      </nav>
+
+      <!-- Mobile Menu Trigger -->
+      <button
+        class="icon-btn mobile-menu-btn"
+        id="menuToggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+          <line x1="3" y1="8" x2="21" y2="8" />
+          <line x1="3" y1="16" x2="21" y2="16" />
+        </svg>
+      </button>
+
+      <!-- Center Brand Lotus Symbol & Wordmark -->
+      <a href="#top" class="brand" aria-label="Ruchira Fashions home">
+        <span class="brand-crest" aria-hidden="true">
+          <svg viewBox="0 0 64 46" width="68" height="49" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+            <!-- Center lotus petal -->
+            <path d="M32 6 C37 15, 37 26, 32 33 C27 26, 27 15, 32 6 Z" fill="currentColor" fill-opacity="0.14" />
+            <!-- Inner left & right petals -->
+            <path d="M32 33 C24 27, 19 19, 20 11 C25 14, 29 21, 32 33 Z" fill="currentColor" fill-opacity="0.1" />
+            <path d="M32 33 C40 27, 45 19, 44 11 C39 14, 35 21, 32 33 Z" fill="currentColor" fill-opacity="0.1" />
+            <!-- Outer left & right petals -->
+            <path d="M31 34 C20 33, 12 27, 10 20 C17 20, 24 25, 31 34 Z" />
+            <path d="M33 34 C44 33, 52 27, 54 20 C47 20, 40 25, 33 34 Z" />
+            <!-- Delicate lower base & water line -->
+            <path d="M22 37 C26 39, 38 39, 42 37" opacity="0.85" />
+            <path d="M16 41 L48 41" opacity="0.45" stroke-width="1" />
+            <circle cx="32" cy="41" r="1.4" fill="currentColor" stroke="none" />
+          </svg>
+        </span>
+        <span class="brand-name">RUCHIRA</span>
+        <span class="brand-sub">— FASHIONS —</span>
+      </a>
+
+      <!-- Right Utility Actions -->
+      <div class="header-nav header-nav-right">
+        <a href="#contact" class="desktop-only-link">Contact</a>
+        <button
+          type="button"
+          class="btn-header-account"
+          id="headerAccountBtn"
+          aria-label="Sign up or sign in"
+        >
+          <span class="account-dot" aria-hidden="true"></span>
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M5 20c1.4-3.8 12.6-3.8 14 0" />
+          </svg>
+          <span class="header-account-label" id="headerAccountLabel">Sign Up</span>
+        </button>
+        <a
+          href="https://wa.me/17732635732?text=Hello%20Kavitha%2C%20I%20would%20love%20to%20explore%20Ruchira%20Fashions%20collections!"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-header-whatsapp"
+          aria-label="Chat on WhatsApp"
+        >
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Cream Mobile Drawer (inspired by reference) -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-top">
+      <div class="drawer-brand">
+        <span class="drawer-brand-name">RUCHIRA</span>
+        <span class="drawer-brand-sub">— FASHIONS —</span>
+      </div>
+      <button class="icon-btn drawer-close" id="menuClose" type="button" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+          <line x1="6" y1="6" x2="18" y2="18" />
+          <line x1="18" y1="6" x2="6" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-drawer-links" aria-label="Mobile navigation">
+      <a href="#top">Home</a>
+      <a href="#collections">Collections</a>
+      <a href="#what-we-offer">What We Offer</a>
+      <a href="#our-mission">Our Mission</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="mobile-drawer-footer">
+      <p class="drawer-tagline">Where Elegance Meets Quality &amp; Affordability</p>
+      <button type="button" class="drawer-account-btn" id="drawerAccountBtn">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M5 20c1.4-3.8 12.6-3.8 14 0" />
+        </svg>
+        <span id="drawerAccountLabel">Sign In / Register</span>
+      </button>
+      <a
+        href="https://wa.me/17732635732?text=Hello%20Kavitha%2C%20I%20would%20love%20to%20know%20more%20about%20Ruchira%20Fashions!"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="drawer-whatsapp-link"
+      >
+        WhatsApp Kavitha · 773-263-5732 →
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Banner -->
+    <section class="hero" aria-label="Welcome to Ruchira Fashions">
+      <div class="hero-media">
+        <img
+          src="assets/hero.jpg"
+          alt="Woman draped in a champagne-gold embroidered silk saree from Ruchira Fashions"
+          class="hero-img"
+          fetchpriority="high"
+          decoding="async"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow hero-eyebrow">
+          <span>Where Elegance Meets Quality &amp; Affordability</span>
+          <span class="eyebrow-line" aria-hidden="true"></span>
+        </p>
+
+        <h1 class="hero-title">
+          A Warm Welcome to<br />
+          Ruchira Fashions
+        </h1>
+
+        <p class="hero-italic">
+          Your destination for beautiful Indian ethnic wear and the latest fashion trends.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#collections" class="btn btn-gold">
+            <span>Explore Collections</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+          <a
+            href="https://wa.me/17732635732?text=Hello%20Kavitha%2C%20I%20am%20interested%20in%20your%20latest%20collections%20at%20Ruchira%20Fashions."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline"
+          >
+            <span>Chat on WhatsApp</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-corner-note" aria-hidden="true">
+        Timeless &nbsp;·&nbsp; Elegant &nbsp;·&nbsp; Affordable
+      </div>
+    </section>
+
+    <!-- Featured Collections (3 Arched-Top Cards) -->
+    <section class="section collections-section" id="collections">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow centered">Curated For You</p>
+          <h2 class="section-title">Our Collections</h2>
+          <div class="diamond-divider" aria-hidden="true">
+            <span class="line"></span>
+            <span class="diamond">◆</span>
+            <span class="line"></span>
+          </div>
+          <p class="section-subtitle">
+            Exclusive designs and premium-quality fabrics thoughtfully selected for everyday elegance and special celebrations.
+          </p>
+        </div>
+
+        <div class="collections-grid">
+          <!-- Card 1 -->
+          <article class="arch-card reveal" data-collection="sarees">
+            <div class="arch-card-media">
+              <img
+                src="assets/sarees.jpg"
+                alt="Handwoven antique gold and emerald green silk saree"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="arch-card-body">
+              <p class="card-eyebrow">Signature Drapes</p>
+              <h3 class="card-title">Silk &amp; Designer Sarees</h3>
+              <p class="card-copy">Graceful weaves for weddings, pujas, and festive occasions.</p>
+              <button type="button" class="btn btn-card" data-open-modal="sarees">
+                <span>View Details</span>
+                <span class="btn-arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="arch-card reveal" data-collection="kurtas">
+            <div class="arch-card-media">
+              <img
+                src="assets/kurtas.jpg"
+                alt="Ivory and muted gold embroidered kurta set with sheer dupatta"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="arch-card-body">
+              <p class="card-eyebrow">Everyday Elegance</p>
+              <h3 class="card-title">Kurta &amp; Anarkali Sets</h3>
+              <p class="card-copy">Refined silhouettes crafted for effortless comfort and poise.</p>
+              <button type="button" class="btn btn-card" data-open-modal="kurtas">
+                <span>View Details</span>
+                <span class="btn-arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="arch-card reveal" data-collection="festive">
+            <div class="arch-card-media">
+              <img
+                src="assets/festive.jpg"
+                alt="Deep burgundy and gold embroidered festive outfit"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="arch-card-body">
+              <p class="card-eyebrow">Trending Now</p>
+              <h3 class="card-title">Festive &amp; Party Wear</h3>
+              <p class="card-copy">Special-occasion glamour that makes every moment shine.</p>
+              <button type="button" class="btn btn-card" data-open-modal="festive">
+                <span>View Details</span>
+                <span class="btn-arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE TRADITIONAL COLLECTION (Sarees & Ethnic Dresses — Supabase-ready) -->
+    <section class="traditional-section" id="traditional-collection" aria-labelledby="traditional-heading">
+      <div class="diamond-rule" aria-hidden="true">
+        <span class="rule-line"></span>
+        <span class="diamond">◆</span>
+        <span class="rule-line"></span>
+      </div>
+
+      <div class="container traditional-inner">
+        <div class="section-header reveal">
+          <p class="eyebrow centered">Ruchira Fashions</p>
+          <h2 class="section-title" id="traditional-heading">The Traditional Collection</h2>
+          <div class="diamond-divider" aria-hidden="true">
+            <span class="line"></span>
+            <span class="diamond">◆</span>
+            <span class="line"></span>
+          </div>
+          <p class="traditional-tagline">Timeless Traditions, Beautifully Styled.</p>
+          <p class="section-subtitle">
+            Explore our Sarees and Ethnic Dresses collections. Every card is ready to display original Ruchira Fashions photography with true colours, weaves, and embroidery details.
+          </p>
+        </div>
+
+        <!-- Collection Tabs (All / Sarees / Ethnic Dresses) -->
+        <div class="traditional-tabs" id="traditionalTabs" role="tablist" aria-label="Traditional wear collections"></div>
+
+        <!-- Subcategory Filter Pills -->
+        <div class="traditional-subfilters" id="traditionalSubfilters" aria-label="Filter by style"></div>
+
+        <!-- Dynamic Catalog Container (populated from traditional-products.js / Supabase) -->
+        <div id="traditionalCatalog"></div>
+
+        <p class="trad-footer-note">
+          <strong>Authentic Product Photographs:</strong> Original Ruchira Fashions photographs, product names, and prices will appear here directly without AI alteration — preserving every true colour, fabric pattern, and embroidery detail.
+        </p>
+      </div>
+    </section>
+
+    <!-- What We Offer (4-Column Promise Band) -->
+    <section class="offer-band" id="what-we-offer" aria-labelledby="offer-heading">
+      <div class="diamond-rule" aria-hidden="true">
+        <span class="rule-line"></span>
+        <span class="diamond">◆</span>
+        <span class="rule-line"></span>
+      </div>
+
+      <div class="container offer-inner">
+        <div class="section-header compact reveal">
+          <p class="eyebrow centered">What We Offer</p>
+          <h2 class="section-title sm" id="offer-heading">Elegance in Every Detail</h2>
+        </div>
+
+        <div class="offer-grid">
+          <div class="offer-item reveal">
+            <span class="offer-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4L12 2z" />
+              </svg>
+            </span>
+            <h3>Latest &amp; Trending Designs</h3>
+            <p>Fresh Indian ethnic wear curated around the latest styles and timeless silhouettes.</p>
+          </div>
+
+          <div class="offer-item reveal">
+            <span class="offer-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3L4 8l8 5 8-5-8-5z" />
+                <path d="M4 13l8 5 8-5" />
+                <path d="M4 18l8 5 8-5" opacity="0.65" />
+              </svg>
+            </span>
+            <h3>Premium Quality Fabrics</h3>
+            <p>Soft, breathable, and richly detailed fabrics chosen for lasting beauty and comfort.</p>
+          </div>
+
+          <div class="offer-item reveal">
+            <span class="offer-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21s-6.5-4.3-6.5-10.2C5.5 7.4 8.2 5 12 8.2 15.8 5 18.5 7.4 18.5 10.8 18.5 16.7 12 21 12 21z" />
+              </svg>
+            </span>
+            <h3>Elegant Outfits for Every Occasion</h3>
+            <p>From everyday elegance to special-occasion glamour, styled for confidence and grace.</p>
+          </div>
+
+          <div class="offer-item reveal">
+            <span class="offer-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 20 8.5 12 22 4 8.5 12 2" />
+                <line x1="4" y1="8.5" x2="20" y2="8.5" />
+                <line x1="12" y1="2" x2="12" y2="22" opacity="0.5" />
+              </svg>
+            </span>
+            <h3>Beautiful Collections at Affordable Prices</h3>
+            <p>Exclusive looks brought to you thoughtfully at prices that everyone can afford.</p>
+          </div>
+        </div>
+
+        <!-- Blouse Customization Service Showcase -->
+        <div class="blouse-showcase" id="blouse-customization">
+          <div class="blouse-split">
+            <div class="reveal">
+              <p class="blouse-eyebrow">Tailored For You</p>
+              <h3 class="blouse-title">
+                Blouse <em>Customization</em>
+              </h3>
+              <p class="blouse-desc">
+                Create your dream blouse with personalized designs, neck patterns, sleeve styles, embroidery and perfect finishing.
+              </p>
+              <div class="blouse-cta-row">
+                <button type="button" class="btn btn-gold" id="openBlouseModal">
+                  <span>Customize Your Blouse</span>
+                  <span class="btn-arrow" aria-hidden="true">→</span>
+                </button>
+                <p class="blouse-cta-note">Select any design option below to start your enquiry</p>
+              </div>
+            </div>
+
+            <div class="blouse-visuals reveal">
+              <figure class="blouse-visual-card" style="margin: 0;">
+                <img
+                  src="assets/blouse-customization.jpg"
+                  alt="Custom sage-green and warm ivory embroidered silk blouse with champagne-gold zari and pearl detailing"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption class="blouse-visual-caption">Zari &amp; Neckline Finishing</figcaption>
+              </figure>
+              <figure class="blouse-visual-card" style="margin: 0;">
+                <img
+                  src="assets/blouse-styles.jpg"
+                  alt="Back view of custom warm-ivory embroidered blouse with keyhole back, silk tie dori, antique-gold latkans, and elbow sleeves"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption class="blouse-visual-caption">Custom Back &amp; Sleeves</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="blouse-features-grid" aria-label="Blouse customization options">
+            <button type="button" class="blouse-feature-card reveal" data-blouse-design="Neck Designs">
+              <span class="blouse-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 4l3 0c1 4 7 4 8 0l3 0 1 6-3 1v9H7v-9l-3-1 1-6z" />
+                </svg>
+              </span>
+              <h4>Neck Designs</h4>
+              <p>Boat, sweetheart, round, U, V, keyhole, collar, and custom front-neck patterns.</p>
+              <span class="blouse-feature-hint">Enquire →</span>
+            </button>
+
+            <button type="button" class="blouse-feature-card reveal" data-blouse-design="Sleeve Designs">
+              <span class="blouse-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 9c3-4 13-4 16 0l-2 6H6L4 9z" />
+                  <path d="M6 15l2 5h8l2-5" />
+                </svg>
+              </span>
+              <h4>Sleeve Designs</h4>
+              <p>Short, elbow, full, puff, ruffled, scalloped, and embroidered border sleeves.</p>
+              <span class="blouse-feature-hint">Enquire →</span>
+            </button>
+
+            <button type="button" class="blouse-feature-card reveal" data-blouse-design="Back Designs">
+              <span class="blouse-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l3 4-3 5-3-5 3-4z" />
+                  <path d="M6 12c0 5 3 8 6 9 3-1 6-4 6-9" />
+                </svg>
+              </span>
+              <h4>Back Designs</h4>
+              <p>Deep-back shapes, silk tie doris, antique-gold latkans, sheer nets, and button backs.</p>
+              <span class="blouse-feature-hint">Enquire →</span>
+            </button>
+
+            <button type="button" class="blouse-feature-card reveal" data-blouse-design="Embroidery & Embellishments">
+              <span class="blouse-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l2 5.5L19.5 10 14 12.5 12 18l-2-5.5L4.5 10 10 8.5 12 3z" />
+                </svg>
+              </span>
+              <h4>Embroidery &amp; Embellishments</h4>
+              <p>Zari, maggam, mirror work, pearl borders, beads, and delicate floral motifs.</p>
+              <span class="blouse-feature-hint">Enquire →</span>
+            </button>
+
+            <button type="button" class="blouse-feature-card reveal" data-blouse-design="Fabric & Colour Preferences">
+              <span class="blouse-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3L4 8l8 5 8-5-8-5z" />
+                  <path d="M4 13l8 5 8-5" />
+                </svg>
+              </span>
+              <h4>Fabric &amp; Colour Preferences</h4>
+              <p>Silk, cotton, brocade, organza, and custom-matched shades to complement your saree.</p>
+              <span class="blouse-feature-hint">Enquire →</span>
+            </button>
+
+            <button type="button" class="blouse-feature-card reveal" data-blouse-design="Measurement & Fitting Preferences">
+              <span class="blouse-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="8" width="18" height="8" rx="1.5" />
+                  <line x1="7" y1="8" x2="7" y2="12" />
+                  <line x1="11" y1="8" x2="11" y2="11" />
+                  <line x1="15" y1="8" x2="15" y2="12" />
+                  <line x1="19" y1="8" x2="19" y2="11" />
+                </svg>
+              </span>
+              <h4>Measurement &amp; Fitting Preferences</h4>
+              <p>Custom measurements, lining, padding options, and tailored finishing for comfort.</p>
+              <span class="blouse-feature-hint">Enquire →</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="diamond-rule" aria-hidden="true">
+        <span class="rule-line"></span>
+        <span class="diamond">◆</span>
+        <span class="rule-line"></span>
+      </div>
+    </section>
+
+    <!-- Our Mission / Story Split (with offset gold border frame) -->
+    <section class="section story-section" id="our-mission">
+      <div class="container story-grid">
+        <div class="story-media reveal">
+          <div class="story-frame" aria-hidden="true"></div>
+          <img
+            src="assets/story.jpg"
+            alt="Artfully draped silk sarees and embroidered Indian fabrics beside brass jasmine bowl"
+            class="story-img"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+
+        <div class="story-content reveal">
+          <p class="eyebrow">Our Mission</p>
+          <h2 class="story-title">
+            Your Style, Our Passion.<br />
+            <em>Your Trust, Our Pride.</em>
+          </h2>
+
+          <p class="story-lead">
+            Our mission is to bring you exclusive designs, premium-quality fabrics, and elegant styles at prices that everyone can afford.
+          </p>
+
+          <p class="story-body">
+            From everyday elegance to special-occasion glamour, we bring you fashion that makes every woman feel beautiful, confident, and special.
+          </p>
+
+          <p class="story-italic">
+            Thank you for being a part of our journey. We look forward to bringing a little more beauty and elegance into your wardrobe!
+          </p>
+
+          <div class="story-actions">
+            <a href="#contact" class="btn btn-outline">
+              <span>Connect With Kavitha</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow centered">Contact</p>
+          <h2 class="section-title">Get in Touch</h2>
+          <div class="diamond-divider" aria-hidden="true">
+            <span class="line"></span>
+            <span class="diamond">◆</span>
+            <span class="line"></span>
+          </div>
+          <p class="section-subtitle">
+            Looking for a specific saree, kurta set, or festive outfit? Message Kavitha directly on WhatsApp.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Contact Details Card -->
+          <div class="contact-card reveal">
+            <h3 class="card-heading">Boutique Details</h3>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="8" r="4" />
+                    <path d="M5 20c1.4-4 12.6-4 14 0" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Contact Person</span>
+                  <span class="contact-value">Kavitha</span>
+                </div>
+              </li>
+
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                  </svg>
+                </span>
+                <div class="contact-row-flex">
+                  <div>
+                    <span class="contact-label">WhatsApp &amp; Phone</span>
+                    <a href="tel:+17732635732" class="contact-value link">773-263-5732</a>
+                  </div>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    data-copy="773-263-5732"
+                    data-copy-label="Phone number"
+                    aria-label="Copy phone number"
+                  >
+                    Copy
+                  </button>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-buttons">
+              <a
+                href="https://wa.me/17732635732?text=Hello%20Kavitha%2C%20I%20would%20like%20to%20inquire%20about%20Ruchira%20Fashions."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-gold full"
+              >
+                <span>Message on WhatsApp</span>
+                <span class="btn-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Compact Heritage Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-block">
+          <span class="footer-crest" aria-hidden="true">
+            <svg viewBox="0 0 64 46" width="54" height="39" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M32 6 C37 15, 37 26, 32 33 C27 26, 27 15, 32 6 Z" fill="currentColor" fill-opacity="0.14" />
+              <path d="M32 33 C24 27, 19 19, 20 11 C25 14, 29 21, 32 33 Z" fill="currentColor" fill-opacity="0.1" />
+              <path d="M32 33 C40 27, 45 19, 44 11 C39 14, 35 21, 32 33 Z" fill="currentColor" fill-opacity="0.1" />
+              <path d="M31 34 C20 33, 12 27, 10 20 C17 20, 24 25, 31 34 Z" />
+              <path d="M33 34 C44 33, 52 27, 54 20 C47 20, 40 25, 33 34 Z" />
+              <path d="M22 37 C26 39, 38 39, 42 37" opacity="0.85" />
+              <path d="M16 41 L48 41" opacity="0.45" stroke-width="1" />
+              <circle cx="32" cy="41" r="1.4" fill="currentColor" stroke="none" />
+            </svg>
+          </span>
+          <p class="footer-script">Stay Elegant. Stay Stylish.</p>
+          <p class="footer-tagline">Stay Connected with Ruchira Fashions!</p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#collections">Collections</a>
+          <a href="#what-we-offer">What We Offer</a>
+          <a href="#our-mission">Our Mission</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-socials">
+          <a
+            href="https://wa.me/17732635732?text=Hello%20Kavitha%2C%20staying%20connected%20with%20Ruchira%20Fashions!"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-circle"
+            aria-label="WhatsApp Ruchira Fashions"
+            title="WhatsApp"
+          >
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+          </a>
+          <a
+            href="tel:+17732635732"
+            class="social-circle"
+            aria-label="Call Kavitha"
+            title="Call 773-263-5732"
+          >
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.78.65 2.63a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.45-1.22a2 2 0 0 1 2.11-.45c.85.31 1.73.53 2.63.65A2 2 0 0 1 22 16.92z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="diamond-rule footer-rule" aria-hidden="true">
+        <span class="rule-line"></span>
+        <span class="diamond">◆</span>
+        <span class="rule-line"></span>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ruchira Fashions</p>
+        <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+          <span class="top-circle" aria-hidden="true">↑</span>
+          <span>Back to Top</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/17732635732?text=Hello%20Kavitha%2C%20I%20would%20love%20to%20explore%20Ruchira%20Fashions!"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-whatsapp"
+    aria-label="Chat with Kavitha on WhatsApp"
+    title="Chat with Kavitha on WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+    </svg>
+  </a>
+
+  <!-- Simple Collection Quick-View Modal -->
+  <div class="modal-backdrop" id="collectionModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close details">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <line x1="6" y1="6" x2="18" y2="18" />
+          <line x1="18" y1="6" x2="6" y2="18" />
+        </svg>
+      </button>
+
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img id="modalImg" src="" alt="" />
+        </div>
+        <div class="modal-body">
+          <p class="eyebrow" id="modalEyebrow"></p>
+          <h3 class="modal-title" id="modalTitle"></h3>
+          <p class="modal-description" id="modalDesc"></p>
+          <ul class="modal-highlights" id="modalHighlights"></ul>
+          <a
+            id="modalWhatsapp"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-gold full"
+          >
+            <span>Inquire on WhatsApp</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dedicated Traditional Wear Product Details Modal (Gallery + Zoom + Sizes + Cart) -->
+  <div class="modal-backdrop" id="traditionalModal" role="dialog" aria-modal="true" aria-labelledby="tradModalTitle" aria-hidden="true">
+    <div class="modal-panel trad-modal-panel">
+      <button type="button" class="modal-close" id="tradModalClose" aria-label="Close product details">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <line x1="6" y1="6" x2="18" y2="18" />
+          <line x1="18" y1="6" x2="6" y2="18" />
+        </svg>
+      </button>
+
+      <div class="trad-modal-grid">
+        <div class="trad-gallery">
+          <div class="trad-gallery-stage" id="tradGalleryStage" aria-label="Product image viewer"></div>
+          <div class="trad-gallery-thumbs" id="tradGalleryThumbs" aria-label="Product photo thumbnails"></div>
+        </div>
+        <div class="trad-modal-info">
+          <div class="trad-modal-top-meta">
+            <p class="eyebrow" id="tradModalEyebrow"></p>
+            <span class="trad-stock-pill" id="tradModalStock">In Stock</span>
+          </div>
+          <h3 class="modal-title" id="tradModalTitle"></h3>
+          <p class="trad-modal-price-big" id="tradModalPrice"></p>
+          <p class="modal-description" id="tradModalDesc"></p>
+
+          <div class="trad-size-group" id="tradSizeGroup">
+            <div class="trad-size-header">
+              <span class="trad-size-label">Select Size</span>
+              <span class="trad-size-selected" id="tradSizeSelected">Selected: M</span>
+            </div>
+            <div class="trad-size-grid" id="tradSizeGrid"></div>
+          </div>
+
+          <ul class="trad-meta-list" id="tradModalMeta"></ul>
+
+          <div class="trad-modal-actions">
+            <button type="button" id="tradAddToCart" class="btn btn-gold full">
+              <span>Add to Cart</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </button>
+            <a
+              id="tradModalWhatsapp"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline full"
+            >
+              <span>WhatsApp Enquiry</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+          <p class="trad-modal-note" id="tradModalNote"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Shopping Bag Button (appears when items are added) -->
+  <button
+    type="button"
+    class="floating-bag hidden"
+    id="floatingBag"
+    aria-label="Open shopping bag"
+    title="Shopping Bag"
+  >
+    <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+      <line x1="3" y1="6" x2="21" y2="6" />
+      <path d="M16 10a4 4 0 0 1-8 0" />
+    </svg>
+    <span class="bag-count" id="bagCount">0</span>
+  </button>
+
+  <!-- Traditional Wear Shopping Cart Drawer -->
+  <div class="cart-backdrop" id="tradCartBackdrop"></div>
+  <aside class="cart-drawer" id="tradCartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="cart-header">
+      <h3 class="cart-title">Your Bag</h3>
+      <button type="button" class="cart-close" id="tradCartClose" aria-label="Close bag">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <line x1="6" y1="6" x2="18" y2="18" />
+          <line x1="18" y1="6" x2="6" y2="18" />
+        </svg>
+      </button>
+    </div>
+    <div class="cart-items" id="tradCartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-subtotal">
+        <span>Estimated Subtotal</span>
+        <strong id="tradCartSubtotal">$0</strong>
+      </div>
+      <a
+        id="tradCartWhatsapp"
+        href="https://wa.me/17732635732"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-gold full"
+      >
+        <span>Order on WhatsApp</span>
+        <span class="btn-arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Blouse Customization Enquiry Modal -->
+  <div class="modal-backdrop" id="blouseModal" role="dialog" aria-modal="true" aria-labelledby="blouseModalTitle" aria-hidden="true">
+    <div class="modal-panel blouse-modal-panel">
+      <button type="button" class="modal-close" id="blouseModalClose" aria-label="Close customization enquiry">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <line x1="6" y1="6" x2="18" y2="18" />
+          <line x1="18" y1="6" x2="6" y2="18" />
+        </svg>
+      </button>
+
+      <div class="blouse-modal-head">
+        <p class="eyebrow">Blouse Customization</p>
+        <h3 id="blouseModalTitle">Customize Your Blouse</h3>
+        <p>Share your preferred design and requirements below. We'll open WhatsApp so you can send your enquiry directly to Kavitha.</p>
+      </div>
+
+      <form id="blouseForm" class="blouse-form" novalidate>
+        <div class="blouse-form-row">
+          <div class="form-group">
+            <label for="blouseName">Customer Name *</label>
+            <input type="text" id="blouseName" name="blouseName" placeholder="Your full name" autocomplete="name" required />
+          </div>
+          <div class="form-group">
+            <label for="blousePhone">WhatsApp Number *</label>
+            <input type="tel" id="blousePhone" name="blousePhone" placeholder="e.g. 773-555-0199" autocomplete="tel" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="blouseDesign">Preferred Design</label>
+          <select id="blouseDesign" name="blouseDesign">
+            <option value="Full Custom Blouse">Full Custom Blouse</option>
+            <option value="Neck Designs">Neck Designs</option>
+            <option value="Sleeve Designs">Sleeve Designs</option>
+            <option value="Back Designs">Back Designs</option>
+            <option value="Embroidery & Embellishments">Embroidery &amp; Embellishments</option>
+            <option value="Fabric & Colour Preferences">Fabric &amp; Colour Preferences</option>
+            <option value="Measurement & Fitting Preferences">Measurement &amp; Fitting Preferences</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="blouseNotes">Customization Requirements</label>
+          <textarea
+            id="blouseNotes"
+            name="blouseNotes"
+            rows="3"
+            placeholder="Describe neck pattern, sleeve length, back style, embroidery, colour, fabric, or fitting notes..."
+          ></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="blouseRefImage">Reference Image (Optional)</label>
+          <div class="blouse-file-box">
+            <input type="file" id="blouseRefImage" name="blouseRefImage" accept="image/*" />
+            <p class="blouse-file-note">
+              Preview your reference photo here. When WhatsApp opens, please attach this photo directly in your chat with Kavitha.
+            </p>
+            <div class="blouse-preview-wrap" id="blousePreviewWrap">
+              <img id="blousePreviewImg" class="blouse-preview-img" src="" alt="Uploaded reference preview" />
+              <div class="blouse-preview-meta">
+                <p class="blouse-preview-name" id="blousePreviewName"></p>
+                <button type="button" class="blouse-remove-file" id="blouseRemoveFile">Remove image</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-gold full">
+          <span>Submit Enquiry</span>
+          <span class="btn-arrow" aria-hidden="true">→</span>
+        </button>
+
+        <p class="blouse-disclaimer">
+          Submitting opens WhatsApp with your enquiry details. Orders are not automatically confirmed — Kavitha will discuss design details, pricing, and timeline with you personally.
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Customer Authentication Modal (Supabase Auth) -->
+  <div class="modal-backdrop" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authModalTitle" aria-hidden="true">
+    <div class="modal-panel auth-modal-panel">
+      <button type="button" class="modal-close" id="authModalClose" aria-label="Close account dialog">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <line x1="6" y1="6" x2="18" y2="18" />
+          <line x1="18" y1="6" x2="6" y2="18" />
+        </svg>
+      </button>
+
+      <div class="auth-modal-brand">
+        <span class="auth-crest" aria-hidden="true">
+          <svg viewBox="0 0 64 46" width="42" height="30" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M32 6 C37 15, 37 26, 32 33 C27 26, 27 15, 32 6 Z" fill="currentColor" fill-opacity="0.14" />
+            <path d="M32 33 C24 27, 19 19, 20 11 C25 14, 29 21, 32 33 Z" fill="currentColor" fill-opacity="0.1" />
+            <path d="M32 33 C40 27, 45 19, 44 11 C39 14, 35 21, 32 33 Z" fill="currentColor" fill-opacity="0.1" />
+            <path d="M31 34 C20 33, 12 27, 10 20 C17 20, 24 25, 31 34 Z" />
+            <path d="M33 34 C44 33, 52 27, 54 20 C47 20, 40 25, 33 34 Z" />
+            <path d="M22 37 C26 39, 38 39, 42 37" opacity="0.85" />
+          </svg>
+        </span>
+        <p class="auth-eyebrow">Ruchira Fashions</p>
+        <h3 class="auth-title" id="authModalTitle">Welcome Back</h3>
+        <p class="auth-subtitle" id="authModalSubtitle">Sign in to your Ruchira Fashions account using your email and password.</p>
+      </div>
+
+      <!-- Mode Tabs -->
+      <div class="auth-tabs auth-tabs-two" id="authTabs" role="tablist" aria-label="Authentication options">
+        <button type="button" class="auth-tab" role="tab" aria-selected="false" data-auth-tab="signup">Sign Up</button>
+        <button type="button" class="auth-tab active" role="tab" aria-selected="true" data-auth-tab="login">Login</button>
+      </div>
+
+      <!-- Status / Error Feedback -->
+      <div class="auth-alert" id="authAlert" role="alert" aria-live="polite"></div>
+
+      <!-- Google OAuth Option (shown on Sign Up & Login) -->
+      <div class="auth-oauth-wrap" id="authOauthWrap">
+        <button type="button" class="btn-auth-google" id="authGoogleBtn">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82Z"/>
+            <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24Z"/>
+            <path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09Z"/>
+            <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96Z"/>
+          </svg>
+          <span>Continue with Google</span>
+        </button>
+        <div class="auth-or-divider" aria-hidden="true">
+          <span>or continue with email</span>
+        </div>
+      </div>
+
+      <!-- 1. Login View -->
+      <div class="auth-view active" data-auth-view="login">
+        <form id="authLoginForm" class="auth-form" novalidate>
+          <div class="form-group">
+            <label for="authLoginEmail">Email Address</label>
+            <input type="email" id="authLoginEmail" placeholder="you@example.com" autocomplete="email" required />
+          </div>
+          <div class="form-group">
+            <div class="auth-row-between">
+              <label for="authLoginPassword">Password</label>
+              <button type="button" class="auth-link" data-auth-switch="forgot">Forgot password?</button>
+            </div>
+            <div class="auth-password-wrap">
+              <input type="password" id="authLoginPassword" placeholder="Enter your password" autocomplete="current-password" required />
+              <button type="button" class="auth-pw-toggle" data-pw-toggle="authLoginPassword" aria-label="Show password" aria-pressed="false">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z" />
+                  <circle cx="12" cy="12" r="2.8" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-gold full">
+            <span>Sign In</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </button>
+        </form>
+        <p class="auth-divider-note">
+          Prefer a one-time code? <button type="button" class="auth-link" data-auth-switch="otp">Sign in with Email OTP</button>
+        </p>
+      </div>
+
+      <!-- 2. Sign Up View -->
+      <div class="auth-view" data-auth-view="signup">
+        <form id="authSignupForm" class="auth-form" novalidate>
+          <div class="form-group">
+            <label for="authSignupName">Full Name *</label>
+            <input type="text" id="authSignupName" placeholder="Your full name" autocomplete="name" required />
+          </div>
+          <div class="form-group">
+            <label for="authSignupPhone">WhatsApp / Phone (Optional)</label>
+            <input type="tel" id="authSignupPhone" placeholder="e.g. 773-555-0199" autocomplete="tel" />
+          </div>
+          <div class="form-group">
+            <label for="authSignupEmail">Email Address *</label>
+            <input type="email" id="authSignupEmail" placeholder="you@example.com" autocomplete="email" required />
+          </div>
+          <div class="form-group">
+            <label for="authSignupPassword">Password *</label>
+            <div class="auth-password-wrap">
+              <input type="password" id="authSignupPassword" placeholder="Minimum 8 characters" autocomplete="new-password" minlength="8" required />
+              <button type="button" class="auth-pw-toggle" data-pw-toggle="authSignupPassword" aria-label="Show password" aria-pressed="false">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z" />
+                  <circle cx="12" cy="12" r="2.8" />
+                </svg>
+              </button>
+            </div>
+            <p class="auth-hint">Use at least 8 characters. Passwords are secured by Supabase Auth.</p>
+          </div>
+          <div class="form-group">
+            <label for="authSignupConfirm">Confirm Password *</label>
+            <input type="password" id="authSignupConfirm" placeholder="Re-enter your password" autocomplete="new-password" minlength="8" required />
+          </div>
+          <button type="submit" class="btn btn-gold full">
+            <span>Create Account</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </button>
+        </form>
+        <p class="auth-divider-note">
+          Already have an account? <button type="button" class="auth-link" data-auth-switch="login">Sign In</button>
+        </p>
+      </div>
+
+      <!-- 2b. Sign Up Success Confirmation View -->
+      <div class="auth-view" data-auth-view="signup-success">
+        <div class="auth-success-card" role="status" aria-live="polite">
+          <div class="auth-success-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+          </div>
+          <p class="auth-success-primary" id="authSuccessPrimary">
+            Your Ruchira Fashions account has been created successfully!
+          </p>
+          <p class="auth-success-secondary" id="authSuccessSecondary">
+            Please check your email and verify your email address before logging in.
+          </p>
+          <span class="auth-highlight-email" id="authSuccessEmail"></span>
+        </div>
+
+        <button type="button" class="btn btn-gold full" id="authSuccessContinueBtn">
+          <span id="authSuccessContinueLabel">Continue to Login</span>
+          <span class="btn-arrow" aria-hidden="true">→</span>
+        </button>
+
+        <div class="auth-success-links" id="authSuccessVerifyLinks">
+          <button type="button" class="auth-link" data-auth-switch="verify-email">Enter 6-digit verification code</button>
+          <span aria-hidden="true">·</span>
+          <button type="button" class="auth-link" id="authSuccessResendBtn">Resend email</button>
+        </div>
+      </div>
+
+      <!-- 3. Email Verification View -->
+      <div class="auth-view" data-auth-view="verify-email">
+        <div class="auth-highlight-box">
+          <p>We sent a verification email to</p>
+          <span class="auth-highlight-email" id="authVerifyEmailText">your email address</span>
+        </div>
+        <form id="authVerifyForm" class="auth-form" novalidate>
+          <div class="form-group">
+            <label for="authVerifyCode">6-Digit Verification Code</label>
+            <input
+              type="text"
+              id="authVerifyCode"
+              class="auth-otp-input"
+              inputmode="numeric"
+              autocomplete="one-time-code"
+              maxlength="6"
+              placeholder="000000"
+            />
+            <p class="auth-hint">Click the confirmation link in your email, or enter the 6-digit code if included in your email.</p>
+          </div>
+          <button type="submit" class="btn btn-gold full">
+            <span>Verify Email</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </button>
+        </form>
+        <div class="auth-divider-note">
+          <button type="button" class="auth-link" id="authVerifyResendBtn">Resend verification email</button>
+          &nbsp;·&nbsp;
+          <button type="button" class="auth-link" data-auth-switch="login">Back to Sign In</button>
+        </div>
+      </div>
+
+      <!-- 4. Email OTP View -->
+      <div class="auth-view" data-auth-view="otp">
+        <form id="authOtpSendForm" class="auth-form" novalidate>
+          <div class="form-group">
+            <label for="authOtpEmail">Email Address</label>
+            <input type="email" id="authOtpEmail" placeholder="you@example.com" autocomplete="email" required />
+            <p class="auth-hint">We'll email you a 6-digit one-time passcode (creates an account automatically if you're new).</p>
+          </div>
+          <button type="submit" class="btn btn-gold full">
+            <span>Send 6-Digit Code</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </button>
+          <p class="auth-divider-note">
+            Prefer password login? <button type="button" class="auth-link" data-auth-switch="login">Back to Login</button>
+          </p>
+        </form>
+
+        <form id="authOtpVerifyForm" class="auth-form auth-step-hidden" novalidate>
+          <div class="auth-highlight-box">
+            <p>Enter the 6-digit code sent to</p>
+            <span class="auth-highlight-email" id="authOtpEmailText">your email address</span>
+          </div>
+          <div class="form-group">
+            <label for="authOtpCode">One-Time Passcode (OTP)</label>
+            <input
+              type="text"
+              id="authOtpCode"
+              class="auth-otp-input"
+              inputmode="numeric"
+              autocomplete="one-time-code"
+              maxlength="6"
+              placeholder="000000"
+              required
+            />
+          </div>
+          <button type="submit" class="btn btn-gold full">
+            <span>Verify &amp; Sign In</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </button>
+          <div class="auth-divider-note">
+            <button type="button" class="auth-link" id="authOtpResendBtn">Resend code</button>
+            &nbsp;·&nbsp;
+            <button type="button" class="auth-link" id="authOtpChangeEmailBtn">Change email</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- 5. Forgot Password View -->
+      <div class="auth-view" data-auth-view="forgot">
+        <form id="authForgotForm" class="auth-form" novalidate>
+          <div class="form-group">
+            <label for="authForgotEmail">Registered Email Address</label>
+            <input type="email" id="authForgotEmail" placeholder="you@example.com" autocomplete="email" required />
+          </div>
+          <button type="submit" class="btn btn-gold full">
+            <span>Send Reset Link</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </button>
+        </form>
+        <p class="auth-divider-note">
+          Remembered your password? <button type="button" class="auth-link" data-auth-switch="login">Back to Sign In</button>
+        </p>
+      </div>
+
+      <!-- 6. Password Reset View -->
+      <div class="auth-view" data-auth-view="reset">
+        <form id="authResetForm" class="auth-form" novalidate>
+          <div class="form-group">
+            <label for="authResetPassword">New Password *</label>
+            <div class="auth-password-wrap">
+              <input type="password" id="authResetPassword" placeholder="Minimum 8 characters" autocomplete="new-password" minlength="8" required />
+              <button type="button" class="auth-pw-toggle" data-pw-toggle="authResetPassword" aria-label="Show password" aria-pressed="false">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z" />
+                  <circle cx="12" cy="12" r="2.8" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="authResetConfirm">Confirm New Password *</label>
+            <input type="password" id="authResetConfirm" placeholder="Re-enter new password" autocomplete="new-password" minlength="8" required />
+          </div>
+          <button type="submit" class="btn btn-gold full">
+            <span>Update Password</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </button>
+        </form>
+        <p class="auth-divider-note">
+          <button type="button" class="auth-link" data-auth-switch="account">Back to My Account</button>
+        </p>
+      </div>
+
+      <!-- 7 & 8. My Account & Logout View -->
+      <div class="auth-view" data-auth-view="account">
+        <div class="auth-account-card">
+          <div class="auth-avatar" id="authAccountAvatar" aria-hidden="true">RF</div>
+          <div class="auth-account-meta">
+            <p class="auth-account-name" id="authAccountName">Valued Customer</p>
+            <p class="auth-account-email" id="authAccountEmail"></p>
+            <span class="auth-verify-pill verified" id="authAccountBadge">Email Verified</span>
+          </div>
+        </div>
+
+        <form id="authAccountForm" class="auth-form" novalidate>
+          <div class="form-group">
+            <label for="authAccName">Full Name</label>
+            <input type="text" id="authAccName" placeholder="Your full name" autocomplete="name" required />
+          </div>
+          <div class="form-group">
+            <label for="authAccPhone">WhatsApp / Phone</label>
+            <input type="tel" id="authAccPhone" placeholder="e.g. 773-555-0199" autocomplete="tel" />
+          </div>
+          <div class="form-group">
+            <label for="authAccEmail">Email Address</label>
+            <input type="email" id="authAccEmail" readonly />
+          </div>
+          <button type="submit" class="btn btn-gold full">
+            <span>Save Profile</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </button>
+        </form>
+
+        <div class="auth-account-actions">
+          <button type="button" class="btn btn-outline" id="authAccountVerifyBtn" style="display:none;">Verify Email</button>
+          <button type="button" class="btn btn-outline" id="authAccountChangePwBtn">Change Password</button>
+          <a
+            href="https://wa.me/17732635732?text=Hello%20Kavitha%2C%20I%20have%20a%20question%20about%20my%20Ruchira%20Fashions%20account."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline"
+          >
+            WhatsApp Help
+          </a>
+        </div>
+
+        <button type="button" class="btn btn-auth-logout" id="authLogoutBtn">Log Out</button>
+      </div>
+
+      <p class="auth-security-note">Protected by Supabase Authentication · Passwords are never stored in our database.</p>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+  <script
+    src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js"
+    integrity="sha384-8iyj9fdzaHyaEbnrpV+/XO7DfQDpyCLUCXjvf8ZUSCdo2V6Tl2aFEkgp+PKsaN+p"
+    crossorigin="anonymous"
+  ></script>
+  <script src="supabase-config.js"></script>
+  <script src="auth.js"></script>
+  <script src="traditional-products.js"></script>
+  <script src="traditional.js"></script>
+  <script src="blouse-customization.js"></script>
+</body>
+</html>

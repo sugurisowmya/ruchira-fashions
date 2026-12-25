@@ -1,0 +1,35 @@
+# Environment variables & local secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Private keys, certificates & credential dumps
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.*
+service-account*.json
+supabase-secret*
+
+# Node / temporary tooling (not used by this plain HTML/CSS/JS site)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local logs & temporary files
+*.log
+*.tmp
+*.bak
